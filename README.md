@@ -2,6 +2,12 @@
 
 一个基于树莓派 SPI 接口驱动级联 MAX7219 点阵模块的项目，支持从终端接收英文信息并滚动显示在 4 块 8×8 LED 点阵组成的长条屏幕上（总分辨率 32×8）。
 
+![硬件接线与显示效果](imgs/hardware_wiring.jpg)
+
+*树莓派 5 通过 SPI0 驱动四块级联 MAX7219 8×8 点阵模块*
+
+![显示效果](imgs/display_text.jpg)
+
 ---
 
 ## 硬件要求
@@ -11,6 +17,8 @@
 - 杜邦线若干
 
 ## 接线图
+
+![实物接线](imgs/hardware_wiring.jpg)
 
 | 信号 | 树莓派 GPIO | 物理引脚 | 模块引脚 |
 |------|------------|---------|---------|
@@ -97,6 +105,10 @@ sudo python3 main.py
 ```
 
 ### 2. 命令行工具（display.py）★ 推荐
+
+![滚动显示效果](imgs/scroll_demo.jpg)
+
+*长文本自动从右向左滚动经过四块屏幕*
 
 支持命令行参数 + 管道输入，显示完自动退出：
 
@@ -216,3 +228,6 @@ sudo python3 test_frame.py
 ## 许可证
 
 MIT License
+
+## 效果图
+![image01](./display.py)

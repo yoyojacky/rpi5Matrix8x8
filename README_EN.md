@@ -2,6 +2,12 @@
 
 A Raspberry Pi SPI-based project for driving cascaded MAX7219 dot matrix modules. It receives English text from the terminal and scrolls it across four 8×8 LED matrices arranged in a 32×8 strip.
 
+![Hardware wiring and display](imgs/hardware_wiring.jpg)
+
+*Raspberry Pi 5 driving four cascaded MAX7219 8×8 matrix modules via SPI0*
+
+![Display effect](imgs/display_text.jpg)
+
 ---
 
 ## Hardware Requirements
@@ -11,6 +17,8 @@ A Raspberry Pi SPI-based project for driving cascaded MAX7219 dot matrix modules
 - Dupont jumper wires
 
 ## Wiring Diagram
+
+![Hardware wiring photo](imgs/hardware_wiring.jpg)
 
 | Signal | Raspberry Pi GPIO | Physical Pin | Module Pin |
 |--------|------------------|--------------|------------|
@@ -97,6 +105,10 @@ Interactive commands:
 ```
 
 ### 2. Command-Line Tool (display.py) ★ Recommended
+
+![Scrolling text demo](imgs/scroll_demo.jpg)
+
+*Long text automatically scrolls from right to left across all four screens*
 
 Supports CLI arguments and pipe input; exits automatically after displaying:
 
