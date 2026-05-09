@@ -1,0 +1,11 @@
+MAX7219 4x8x8 LED Matrix Terminal Display for Raspberry Pi
+
+A lightweight Python project that drives four cascaded MAX7219 8x8 LED matrices (32x8 total) via Raspberry Pi SPI0. It receives English text from the terminal or shell pipes and displays it as smooth scrolling marquee.
+
+Key features:
+- Interactive mode and CLI mode with pipe support
+- 5x7 ASCII font with automatic scrolling for long text
+- Fixes common Pi 5 SPI cascade issues (CS latch timing, reversed DIN direction)
+- Perfect for displaying system stats, notifications, or custom messages on a physical LED strip
+
+Hardware: Raspberry Pi + 4x MAX7219 8x8 matrices (DIN→DOUT cascade on SPI0)
